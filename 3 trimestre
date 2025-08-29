@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=devi e-width, initial-scarle=1.0"
+   <title>introdução ao JS</title>
+</head>
+<body>
+   <hl id="titulo">introdução a JS</hl>
+
+ <script>
+  //insira seu codigo JavaScrpt!
+  const titulo =  document.getElementById('titulo')
+  console.log(titulo.textContent)
+ </scrpt>
+</body>
+</html>
